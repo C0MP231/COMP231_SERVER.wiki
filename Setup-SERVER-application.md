@@ -1,1 +1,1 @@
-1. ![](http://prntscr.com/i4qkvy)
+<img src="http://prntscr.com/i4qkvy">
