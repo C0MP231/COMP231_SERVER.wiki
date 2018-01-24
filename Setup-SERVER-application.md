@@ -1,1 +1,0 @@
-<img src="http://prntscr.com/i4qkvy">
